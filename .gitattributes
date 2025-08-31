@@ -1,2 +1,14 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+window.Jupiter.init({
+  displayMode: "integrated",
+  integratedTargetId: "target-container",
+  formProps: {
+    initialAmount: "1000000000",
+    initialInputMint: "So11111111111111111111111111111111111111112",
+    initialOutputMint: "HLrFs1SWFwXqa3kmGDEyXpKGBPVFqDQMpZRryBDtpump",
+    swapMode: "ExactInOrOut",
+  },
+  branding: {
+    name: "PenguDustSwap",
+    logoUri: "https://i.postimg.cc/tTmZQ3cP/pengudustlogo.jpg",
+  },
+});
